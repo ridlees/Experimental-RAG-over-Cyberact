@@ -1,0 +1,8 @@
+streamlit
+requests
+streamlit-tree-select
+faiss-cpu
+numpy
+pymupdf4llm
+rank-bm25
+sentence-transformers
